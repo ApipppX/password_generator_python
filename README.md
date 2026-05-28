@@ -1,4 +1,4 @@
-# 🔐 Secure Password Hub (Pro Version)
+# 🔐 Password Generator
 
 Sebuah aplikasi pembuat kata sandi acak (Random Password Generator) berbasis desktop dengan antarmuka (UI/UX) modern dan premium. Dibuat murni menggunakan Python dan pustaka bawaan `tkinter` tanpa memerlukan instalasi library pihak ketiga.
 
